@@ -1,0 +1,24 @@
+# Node modules
+**/node_modules/
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# Production build
+dist/
+build/
+
+# Local environment files
+**/.env
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Vite local files
+.vite/
+
+# Misc
+*.log
